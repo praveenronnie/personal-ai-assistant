@@ -1,0 +1,9 @@
+streamlit
+faiss-cpu
+numpy
+pymupdf
+ollama
+python-dotenv
+sentence-transformers
+scipy
+spacy

@@ -1,4 +1,4 @@
-# AI Knowledge Assistant (RAG with Ollama + FAISS)
+# AI Knowledge Assistant (RAG with Ollama + FAISS) -> Version-1
 
 A local AI assistant that lets you upload PDFs and ask questions about them.  
 It uses embeddings + vector search to find relevant parts of the document and then generates answers using a local LLM.
